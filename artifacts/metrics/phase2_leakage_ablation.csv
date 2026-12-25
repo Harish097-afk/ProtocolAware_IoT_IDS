@@ -1,0 +1,9 @@
+Track,Model,Accuracy,Precision,Recall,F1,FPR,ROC_AUC,PR_AUC
+Track_A_With_Leakage_21F,RandomForest_Tuned,1.0,1.0,1.0,1.0,0.0,1.0,1.0
+Track_A_With_Leakage_21F,XGBoost,1.0,1.0,1.0,1.0,0.0,1.0,1.0
+Track_A_With_Leakage_21F,LogisticRegression_Scaled,0.9957,0.9984,0.9967,0.9975,0.0105,0.9994,0.9999
+Track_A_With_Leakage_21F,SVM_RBF_Scaled,0.9943,0.9984,0.9951,0.9967,0.0105,0.999,0.9999
+Track_B_Leak_Free_18F,RandomForest_Tuned,0.9972,1.0,0.9967,0.9984,0.0,0.9998,1.0
+Track_B_Leak_Free_18F,XGBoost,0.9972,1.0,0.9967,0.9984,0.0,1.0,1.0
+Track_B_Leak_Free_18F,LogisticRegression_Scaled,0.9943,0.9984,0.9951,0.9967,0.0105,0.9949,0.9991
+Track_B_Leak_Free_18F,SVM_RBF_Scaled,0.9943,0.9984,0.9951,0.9967,0.0105,0.9883,0.9958

@@ -1,0 +1,5 @@
+Architecture,Features_Per_Flow,Accuracy,Precision,Recall,F1,FPR,ROC_AUC,PR_AUC,Batch_Inference_ms
+Global_RF_All_32F,32,0.999,0.9995,0.9995,0.9995,0.0105,1.0,1.0,94.81
+Protocol_Routed_CorrAUC_Top5,5,1.0,1.0,1.0,1.0,0.0,1.0,1.0,205.82
+Protocol_Routed_CorrAUC_Top8,8,1.0,1.0,1.0,1.0,0.0,1.0,1.0,217.48
+Protocol_Routed_CorrAUC_Top12,12,1.0,1.0,1.0,1.0,0.0,1.0,1.0,219.57

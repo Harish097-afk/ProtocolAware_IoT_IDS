@@ -1,0 +1,2 @@
+Comparison,Routed_Mean_F1,Global_Mean_F1,t_stat,p_ttest,p_wilcoxon
+Routed Top-8 vs. Global 32F,0.9892,0.9909,-1.0163,3.3601e-01,4.8828e-02

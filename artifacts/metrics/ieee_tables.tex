@@ -1,0 +1,103 @@
+% Auto-generated IEEE Conference LaTeX Tables (Cleaned)
+
+% Table 1: Phase 2 Temporal/Sequence Leakage Ablation
+\begin{table}
+\caption{Leakage Ablation: With vs. Without Sequence/Timestamp Identifiers}
+\label{tab:leakage_ablation}
+\begin{tabular}{llrrrrrrr}
+\toprule
+Track & Model & Accuracy & Precision & Recall & F1 & FPR & ROC\_AUC & PR\_AUC \\
+\midrule
+Track\_A\_With\_Leakage\_21F & RandomForest\_Tuned & 1.0000 & 1.0000 & 1.0000 & 1.0000 & 0.0000 & 1.0000 & 1.0000 \\
+Track\_A\_With\_Leakage\_21F & XGBoost & 1.0000 & 1.0000 & 1.0000 & 1.0000 & 0.0000 & 1.0000 & 1.0000 \\
+Track\_A\_With\_Leakage\_21F & LogisticRegression\_Scaled & 0.9957 & 0.9984 & 0.9967 & 0.9975 & 0.0105 & 0.9994 & 0.9999 \\
+Track\_A\_With\_Leakage\_21F & SVM\_RBF\_Scaled & 0.9943 & 0.9984 & 0.9951 & 0.9967 & 0.0105 & 0.9990 & 0.9999 \\
+Track\_B\_Leak\_Free\_18F & RandomForest\_Tuned & 0.9972 & 1.0000 & 0.9967 & 0.9984 & 0.0000 & 0.9998 & 1.0000 \\
+Track\_B\_Leak\_Free\_18F & XGBoost & 0.9972 & 1.0000 & 0.9967 & 0.9984 & 0.0000 & 1.0000 & 1.0000 \\
+Track\_B\_Leak\_Free\_18F & LogisticRegression\_Scaled & 0.9943 & 0.9984 & 0.9951 & 0.9967 & 0.0105 & 0.9949 & 0.9991 \\
+Track\_B\_Leak\_Free\_18F & SVM\_RBF\_Scaled & 0.9943 & 0.9984 & 0.9951 & 0.9967 & 0.0105 & 0.9883 & 0.9958 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+
+% Table 2: Phase 3 Global vs. Protocol-Routed CorrAUC
+\begin{table}
+\caption{Global RF vs. Protocol-Routed CorrAUC Ensemble}
+\label{tab:protocol_routing}
+\begin{tabular}{lrrrrrrrrr}
+\toprule
+Architecture & Features\_Per\_Flow & Accuracy & Precision & Recall & F1 & FPR & ROC\_AUC & PR\_AUC & Batch\_Inference\_ms \\
+\midrule
+Global\_RF\_All\_32F & 32 & 0.9990 & 0.9995 & 0.9995 & 0.9995 & 0.0105 & 1.0000 & 1.0000 & 94.8100 \\
+Protocol\_Routed\_CorrAUC\_Top5 & 5 & 1.0000 & 1.0000 & 1.0000 & 1.0000 & 0.0000 & 1.0000 & 1.0000 & 205.8200 \\
+Protocol\_Routed\_CorrAUC\_Top8 & 8 & 1.0000 & 1.0000 & 1.0000 & 1.0000 & 0.0000 & 1.0000 & 1.0000 & 217.4800 \\
+Protocol\_Routed\_CorrAUC\_Top12 & 12 & 1.0000 & 1.0000 & 1.0000 & 1.0000 & 0.0000 & 1.0000 & 1.0000 & 219.5700 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+
+% Table 3: Phase 4 Large-Scale Imbalanced Binary Detection
+\begin{table}
+\caption{Large-Scale Imbalanced Evaluation (20,113 Test Flows)}
+\label{tab:imbalanced_binary}
+\begin{tabular}{lrrrrrrrr}
+\toprule
+Model & Features\_Used & Accuracy & Balanced\_Acc & Macro\_F1 & FPR (Normal->Attack) & FNR (Missed Attack) & ROC\_AUC & PR\_AUC \\
+\midrule
+Global\_RF\_All\_32F (Imbalanced) & 32 & 1.00000 & 1.00000 & 1.00000 & 0.00000 & 0.00000 & 1.00000 & 1.00000 \\
+Protocol\_Routed\_CorrAUC\_Top8 (Imbalanced) & 8 & 0.99995 & 0.99998 & 0.99737 & 0.00000 & 0.00005 & 1.00000 & 1.00000 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+
+% Table 4: Phase 4 5-Class Classification Report (Protocol-Routed Top-8)
+\begin{table}
+\caption{5-Class Attack Taxonomy Performance (Protocol-Routed CorrAUC Top-8)}
+\label{tab:multiclass_report}
+\begin{tabular}{lrrrl}
+\toprule
+ & precision & recall & f1-score & support \\
+\midrule
+DDoS & 0.9985 & 0.9997 & 0.9991 & 10506 \\
+DoS & 0.9994 & 0.9982 & 0.9988 & 8999 \\
+Normal & 1.0000 & 0.9895 & 0.9947 & 95 \\
+Reconnaissance & 0.9980 & 0.9960 & 0.9970 & 497 \\
+Theft & 1.0000 & 1.0000 & 1.0000 & 16 \\
+accuracy & -- & -- & 0.9989 & 20113 \\
+macro avg & 0.9992 & 0.9967 & 0.9979 & 20113 \\
+weighted avg & 0.9989 & 0.9989 & 0.9989 & 20113 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+
+% Table 5: Phase 5 Edge Resource & Latency Benchmark
+\begin{table}
+\caption{Single-Core Edge Resource Footprint and Inference Latency}
+\label{tab:edge_benchmark}
+\begin{tabular}{lrrrrrrl}
+\toprule
+Model & Feat. & Size (MB) & RAM (MB) & Batch (ms) & Flow (ms) & Flows/s & Status \\
+\midrule
+Global\_RF\_All\_32F (Single-Core) & 32 & 1.2780 & 0.9850 & 66.5900 & 0.0333 & 30034.1000 & PASS \\
+Protocol\_Routed\_CorrAUC\_Top8 (Single-Core) & 8 & 2.4590 & 0.1560 & 99.1400 & 0.0496 & 20172.9000 & PASS \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+
+% Table 6: 10-Fold Stratified Statistical Significance
+\begin{table}
+\caption{10-Fold Paired Statistical Test (Protocol-Routed Top-8 vs. Global 32F)}
+\label{tab:stat_significance}
+\begin{tabular}{lrrrll}
+\toprule
+Comparison & Routed\_Mean\_F1 & Global\_Mean\_F1 & t\_stat & p\_ttest & p\_wilcoxon \\
+\midrule
+Routed Top-8 vs. Global 32F & 0.9892 & 0.9909 & -1.0163 & 3.3601e-01 & 4.8828e-02 \\
+\bottomrule
+\end{tabular}
+\end{table}

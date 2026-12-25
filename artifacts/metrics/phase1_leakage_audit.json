@@ -1,0 +1,14 @@
+{
+  "total_raw_rows": 3668522,
+  "curated_rows": 50485,
+  "normal_rows": 477,
+  "attack_rows": 50008,
+  "single_feature_auc_audit": {
+    "pkSeqID": 0.975144,
+    "stime": 0.987519,
+    "ltime": 0.986917,
+    "dur": 0.775655,
+    "sbytes": 0.842321,
+    "state_number": 0.586385
+  }
+}
