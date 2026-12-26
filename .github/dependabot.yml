@@ -1,0 +1,14 @@
+version: 2
+updates:
+  - package-ecosystem: "pip"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    # Only open PRs for security vulnerabilities so pinned scikit-learn==1.6.1 /
+    # numpy==2.0.2 ABI compatibility with serialized .joblib models isn't broken.
+    open-pull-requests-limit: 0
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 2
