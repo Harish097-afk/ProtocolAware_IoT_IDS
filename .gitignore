@@ -1,13 +1,33 @@
+# Dataset binaries (excluded from repository)
 data/raw/
 data/processed/
 *.csv.gz
 *.zip
+*.parquet
+
+# Credentials & secrets (prevent accidental commits)
+.env
+.env.*
+*.token
+*kaggle*.json
+*credentials*.json
+*service_account*.json
+*client_secret*.json
+*.pem
+*.key
+*.p12
+*.pfx
+.kaggle/
+.netrc
+
+# Python & Jupyter runtime artifacts
 __pycache__/
 *.py[cod]
 .ipynb_checkpoints/
 .venv/
 venv/
+.pytest_cache/
+
+# OS metadata
 .DS_Store
 Thumbs.db
-.env
-*.token

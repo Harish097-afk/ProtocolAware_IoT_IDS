@@ -1,0 +1,2 @@
+fd4b7223e5b1f120d2c3f88beea0683f21848ceba1508ca6893a33e3c3e62afe  artifacts/models/global_rf_32f_multiclass.joblib
+342b25beb02659d747baed18fb9c741be14fe9770b8c3c4837ae3454d600718e  artifacts/models/protocol_routed_corrauc_top8.joblib

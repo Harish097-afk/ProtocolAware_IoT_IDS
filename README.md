@@ -12,16 +12,22 @@ Instead of running all 32 flow/window features through a single monolithic model
 
 ~~~text
 ProtocolAware_IoT_IDS/
+├── .github/
+│   ├── dependabot.yml                            # Weekly pip & GitHub Actions security updates
+│   └── workflows/security-ci.yml                 # Secret scan, notebook AST & pickle integrity CI
 ├── notebooks/
 │   ├── 01_data_audit_and_baseline.ipynb              # Phase 1-2: Identifier leakage audit & baseline ablation
 │   ├── 02_corrauc_and_protocol_routing.ipynb         # Phase 3: CorrAUC ranking & prototype protocol router
 │   ├── 03_imbalanced_multiclass_generalization.ipynb # Phase 4: 100,561-flow imbalanced & 5-class eval
 │   └── 04_xai_edge_benchmarking.ipynb                # Phase 5: Figures, edge profiling, stats & LaTeX tables
+├── scripts/
+│   └── verify_and_load_models.py                 # SHA-256 + pickle opcode allowlist verifier before joblib.load
 ├── artifacts/
 │   ├── figures/                                      # 300 DPI publication plots
 │   ├── metrics/                                      # Phase 1-5 CSV/JSON outputs & ieee_tables.tex
-│   └── models/                                       # Serialized single-core joblib bundles (scikit-learn 1.6.1)
+│   └── models/                                       # Serialized single-core joblib bundles + SHA256SUMS.txt
 ├── requirements.txt
+├── SECURITY.md
 ├── LICENSE
 └── .gitignore
 ~~~
